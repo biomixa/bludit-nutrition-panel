@@ -1,0 +1,6 @@
+.nutrition-panel { border-collapse: collapse; max-width: 24rem; width: 100%; }
+.nutrition-panel caption { caption-side: top; font-weight: 700; padding-block: .5rem; text-align: start; }
+.nutrition-panel :is(th, td) { border-top: 1px solid currentColor; padding: .35rem 0; text-align: end; }
+.nutrition-panel th:first-child, .nutrition-panel tfoot td { font-weight: 400; text-align: start; }
+.nutrition-panel [data-indent="1"] th { padding-inline-start: 1rem; }
+.nutrition-panel [data-indent="2"] th { padding-inline-start: 2rem; }

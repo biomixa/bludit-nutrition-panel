@@ -1,0 +1,11 @@
+{
+	"plugin-data": {
+		"name": "Nutrition Panel",
+		"description": "Write [nutrition serving=\"1 bar\" calories=\"180\" fat=\"7\"] in a page to get a nutrition table with percent Daily Values."
+	},
+	"table-title": "Table title",
+	"show-percent-daily-value": "Show percent Daily Value",
+	"us-daily-values-for-adults-and-children-4-and-older": "US Daily Values for adults and children 4 and older",
+	"use-the-built-in-style": "Use the built-in style",
+	"turn-off-to-style-nutrition-panel-in-your-theme": "Turn off to style .nutrition-panel in your theme"
+}
